@@ -1,7 +1,8 @@
 📱 Gerador de QR Code Profissional
 Sabe quando você precisa criar um QR Code rapidinho para um link, um texto ou um contato, mas não quer depender de sites cheios de anúncios e que cobram para baixar a imagem com qualidade?
 
-Esse projeto nasceu exatamente para resolver isso. É um aplicativo de desktop leve, com uma interface bonita (Dark/Light mode) e que vai direto ao ponto. Tudo roda na sua máquina, de forma rápida e segura.
+Esse projeto nasceu exatamente para resolver isso. É um aplicativo de d<img width="566" height="269" alt="image" src="https://github.com/user-attachments/assets/2a24d48e-93af-451c-bb8e-411e45e06312" />
+esktop leve, com uma interface bonita (Dark/Light mode) e que vai direto ao ponto. Tudo roda na sua máquina, de forma rápida e segura.
 
 ✨ O que ele tem de legal?
 É instantâneo: Não tem botão de "Pré-visualizar". O QR Code é desenhado na tela em tempo real, no exato milissegundo em que você digita. Parece até mágica!
