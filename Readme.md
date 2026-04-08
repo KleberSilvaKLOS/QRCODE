@@ -1,7 +1,3 @@
-Aqui está uma sugestão de README.md com um tom bem humano, direto e amigável. Ele serve tanto para quem vai usar o aplicativo quanto para quem quiser ver o seu código.
-
-Você pode copiar o texto abaixo e salvar em um arquivo chamado README.md na mesma pasta do seu projeto:
-
 📱 Gerador de QR Code Profissional
 Sabe quando você precisa criar um QR Code rapidinho para um link, um texto ou um contato, mas não quer depender de sites cheios de anúncios e que cobram para baixar a imagem com qualidade?
 
